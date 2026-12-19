@@ -37,7 +37,7 @@ jobs:
 
       - name: Increase Gradle memory for R8
         run: |
-          echo 'org.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=1g' >> android/gradle.properties
+          echo 'org.gradle.jvmargs=-Xmx5g -XX:MaxMetaspaceSize=768m' >> android/gradle.properties
 
       - name: Build Release APK
         run: |
